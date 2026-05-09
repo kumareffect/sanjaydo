@@ -1,0 +1,600 @@
+@charset "utf-8";
+/* Simple fluid media
+   Note: Fluid media requires that you remove the media's height and width attributes from the HTML
+   http://www.alistapart.com/articles/fluid-images/ 
+*/
+@font-face {
+	font-family: Square;
+	src: url('./Square.eot');
+	src: local('Square'), url('./Square.woff') format('woff'), url('./Square.ttf') format('truetype');
+}
+body {
+    background: #ffffff;
+    padding: 0;
+    margin: 0;
+    color:#333;
+    font:90% "trebuchet ms"		    ,tahoma,verdana,arial,helvetica,sans-serif;
+}
+
+img, object, embed, video {
+	max-width: 100%;
+}
+/* IE 6 does not support max-width so default to width 100% */
+.ie6 img {
+	width:100%;
+}
+
+/*
+	Dreamweaver Fluid Grid Properties
+	----------------------------------
+	dw-num-cols-mobile:		5;
+	dw-num-cols-tablet:		8;
+	dw-num-cols-desktop:	10;
+	dw-gutter-percentage:	25;
+	
+	Inspiration from "Responsive Web Design" by Ethan Marcotte 
+	http://www.alistapart.com/articles/responsive-web-design
+	
+	and Golden Grid System by Joni Korpi
+	http://goldengridsystem.com/
+*/
+
+/* Mobile Layout: 480px and below. */
+
+#header {
+        height: 81px;
+        width: 100%;
+        margin-top: 0px;
+        margin-left: 0px;
+        margin: auto;
+        background: #0197f5;
+    }
+#footer {
+        position: relative;
+        height: 60px;
+        width: 100%;
+        margin-top: 0px;
+        margin-left: 0px;
+        background: #1e73be;
+    }
+
+#background {
+        height: 700px;
+        width: 100%;
+        top: 25px;
+        position: relative;
+        background: url(awesome.jpg)no-repeat;
+        background-size: cover;
+    }
+
+.copyright {
+        position: relative;
+        height: 40px;
+        width: 74px;
+        top: 5px;
+        float: right;
+        margin: auto;
+        left: -80px;
+        margin-top: 5px;
+    }
+.year{
+    position: relative;
+    float: right;
+    font-size: 18px;
+    color: #ffffff;
+    top: -35px;
+    left: 60px;
+}
+#life {
+    position: relative;
+    left: 30px;
+}
+#getregistered {
+    position: relative;
+    text-align: center;
+    top: 50px;
+}
+#username {
+        width: 285px;
+        height: 30px;
+        border-radius: 5px/5px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+        padding: 5px;
+        font-size: 21px;
+    }
+#username::-webkit-input-placeholder{
+    color: #ffffff;
+}
+
+#username:-moz-placeholder {
+    color: #ffffff;
+}
+
+#username::-moz-placeholder {
+    color: #ffffff;
+}
+
+#username:-ms-input-placeholder {
+    color: #ffffff;
+}
+#password {
+        width: 285px;
+        height: 30px;
+        border-radius: 5px/5px;
+        margin-top: 15px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+        padding: 5px;
+        font-size: 21px;
+    }
+#password::-webkit-input-placeholder{
+    color: #ffffff;
+}
+
+#password:-moz-placeholder {
+    color: #ffffff;
+}
+
+#password::-moz-placeholder {
+    color: #ffffff;
+}
+
+#password:-ms-input-placeholder {
+    color: #ffffff;
+}
+.submit {
+    width: 80px;
+    height: 45px;
+    left: 600px;
+    top: 696px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+    color: #ffffff;
+    font-size: 14px;
+    border-radius: 5px/5px;
+        font-family: Square;
+    cursor: pointer;
+    outline: none;
+}
+
+.reset {
+    width: 80px;
+    height: 45px;
+    left: 600px;
+    top: 696px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+    color: #ffffff;
+    font-size: 14px;
+    border-radius: 5px/5px;
+    font-family: Square;
+    cursor: pointer;
+    outline: none;
+}
+
+#login {
+    top: 500px;
+    text-align: center;
+    font-size: 50px;
+    color: #ffffff;
+    font-family: Square;
+}
+
+
+
+
+@media only screen and (min-width: 480px) {
+    
+#header {
+        height: 81px;
+        width: 100%;
+        margin-top: 0px;
+        margin-left: 0px;
+        margin: auto;
+        background: #0197f5;
+    }
+#footer {
+        position: relative;
+        height: 60px;
+        width: 100%;
+        margin-top: 0px;
+        margin-left: 0px;
+        background: #1e73be;
+    }
+#background {
+        height: 700px;
+        width: 100%;
+        top: 25px;
+        position: relative;
+        background: url(awesome.jpg)no-repeat;
+        background-size: cover;
+    }
+
+.copyright {
+        position: relative;
+        height: 40px;
+        width: 74px;
+        top: 5px;
+        float: right;
+        margin: auto;
+        left: -80px;
+        margin-top: 5px;
+    }
+.year{
+    position: relative;
+    float: right;
+    font-size: 18px;
+    color: #ffffff;
+    top: -35px;
+    left: 60px;
+}
+#life {
+    position: relative;
+    left: 30px;
+}
+#getregistered {
+    position: relative;
+    text-align: center;
+    top: 50px;
+}
+#username {
+        width: 400px;
+        height: 40px;
+        border-radius: 5px/5px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+        padding: 5px;
+        font-size: 21px;
+    }
+#username::-webkit-input-placeholder{
+    color: #ffffff;
+}
+
+#username:-moz-placeholder {
+    color: #ffffff;
+}
+
+#username::-moz-placeholder {
+    color: #ffffff;
+}
+
+#username:-ms-input-placeholder {
+    color: #ffffff;
+}
+#password {
+        width: 380px;
+        margin-top: 15px;
+        height: 40px;
+        border-radius: 5px/5px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+        padding: 5px;
+        font-size: 21px;
+    }
+#password::-webkit-input-placeholder{
+    color: #ffffff;
+}
+
+#password:-moz-placeholder {
+    color: #ffffff;
+}
+
+#password::-moz-placeholder {
+    color: #ffffff;
+}
+
+#password:-ms-input-placeholder {
+    color: #ffffff;
+}
+.submit {
+    width: 80px;
+    height: 45px;
+    left: 600px;
+    top: 696px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+    color: #ffffff;
+    font-size: 14px;
+    border-radius: 5px/5px;
+        font-family: Square;
+    cursor: pointer;
+    outline: none;
+}
+
+.reset {
+    width: 80px;
+    height: 45px;
+    left: 600px;
+    top: 696px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+    color: #ffffff;
+    font-size: 14px;
+    border-radius: 5px/5px;
+    font-family: Square;
+    cursor: pointer;
+    outline: none;
+}
+
+#login {
+    top: 500px;
+    text-align: center;
+    font-size: 50px;
+    color: #ffffff;
+        font-family: Square;
+}
+}
+
+
+@media only screen and (min-width: 610px) {
+#header {
+        height: 81px;
+        width: 100%;
+        margin-top: 0px;
+        margin-left: 0px;
+        margin: auto;
+        background: #0197f5;
+    }
+#footer {
+        position: relative;
+        height: 60px;
+        width: 100%;
+        margin-top: 0px;
+        margin-left: 0px;
+        background: #1e73be;
+    }
+
+#background {
+        height: 700px;
+        width: 100%;
+        top: 25px;
+        position: relative;
+        background: url(awesome.jpg)no-repeat;
+        background-size: cover;
+    }
+
+.copyright {
+        position: relative;
+        height: 40px;
+        width: 74px;
+        top: 5px;
+        float: right;
+        margin: auto;
+        left: -80px;
+        margin-top: 5px;
+    }
+.year{
+    position: relative;
+    float: right;
+    font-size: 18px;
+    color: #ffffff;
+    top: -35px;
+    left: 60px;
+}
+#life {
+    position: relative;
+    left: 30px;
+}
+#getregistered {
+    position: relative;
+    text-align: center;
+    top: 50px;
+}
+#username {
+        width: 400px;
+        height: 40px;
+        border-radius: 5px/5px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+        padding: 5px;
+        font-size: 21px;
+    }
+#username::-webkit-input-placeholder{
+    color: #ffffff;
+}
+
+#username:-moz-placeholder {
+    color: #ffffff;
+}
+
+#username::-moz-placeholder {
+    color: #ffffff;
+}
+
+#username:-ms-input-placeholder {
+    color: #ffffff;
+}
+#password {
+        width: 400px;
+        margin-top: 15px;
+        height: 40px;
+        border-radius: 5px/5px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+        padding: 5px;
+        font-size: 21px;
+    }
+#password::-webkit-input-placeholder{
+    color: #ffffff;
+}
+
+#password:-moz-placeholder {
+    color: #ffffff;
+}
+
+#password::-moz-placeholder {
+    color: #ffffff;
+}
+
+#password:-ms-input-placeholder {
+    color: #ffffff;
+}
+.submit {
+    width: 80px;
+    height: 45px;
+    left: 600px;
+    top: 696px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+    color: #ffffff;
+    font-size: 14px;
+    border-radius: 5px/5px;
+        font-family: Square;
+    cursor: pointer;
+    outline: none;
+}
+
+.reset {
+    width: 80px;
+    height: 45px;
+    left: 600px;
+    top: 696px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+    color: #ffffff;
+    font-size: 14px;
+    border-radius: 5px/5px;
+    font-family: Square;
+    cursor: pointer;
+    outline: none;
+}
+
+#login {
+    top: 500px;
+    text-align: center;
+    font-size: 50px;
+    color: #ffffff;
+        font-family: Square;
+}
+}
+
+@media only screen and (min-width: 900px) {
+
+
+#header {
+        height: 81px;
+        width: 100%;
+        margin-top: 0px;
+        margin-left: 0px;
+        margin: auto;
+        background: #0197f5;
+    }
+#footer {
+        position: relative;
+        height: 60px;
+        width: 100%;
+        margin-top: 0px;
+        margin-left: 0px;
+        background: #1e73be;
+    }
+
+#background {
+        height: 700px;
+        width: 100%;
+        top: 25px;
+        position: relative;
+        background: url(awesome.jpg)no-repeat;
+        background-size: cover;
+    }
+
+.copyright {
+        position: relative;
+        height: 40px;
+        width: 74px;
+        top: 5px;
+        float: right;
+        margin: auto;
+        left: -80px;
+        margin-top: 5px;
+    }
+.year{
+    position: relative;
+    float: right;
+    font-size: 18px;
+    color: #ffffff;
+    top: -35px;
+    left: 60px;
+}
+#life {
+    position: relative;
+    left: 30px;
+}
+#getregistered {
+    position: relative;
+    text-align: center;
+    top: 50px;
+}
+#username {
+        width: 400px;
+        height: 40px;
+        border-radius: 5px/5px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+        padding: 5px;
+        font-size: 21px;
+    }
+#username::-webkit-input-placeholder{
+    color: #ffffff;
+}
+
+#username:-moz-placeholder {
+    color: #ffffff;
+}
+
+#username::-moz-placeholder {
+    color: #ffffff;
+}
+
+#username:-ms-input-placeholder {
+    color: #ffffff;
+}
+
+#password {
+        width: 400px;
+        margin-top: 15px;
+        height: 40px;
+        border-radius: 5px/5px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+        padding: 5px;
+        font-size: 21px;
+    }
+#password::-webkit-input-placeholder{
+    color: #ffffff;
+}
+
+#password:-moz-placeholder {
+    color: #ffffff;
+}
+
+#password::-moz-placeholder {
+    color: #ffffff;
+}
+
+#password:-ms-input-placeholder {
+    color: #ffffff;
+}
+.submit {
+    width: 80px;
+    height: 45px;
+    left: 600px;
+    top: 696px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+    color: #ffffff;
+    font-size: 14px;
+    border-radius: 5px/5px;
+        font-family: Square;
+    cursor: pointer;
+    outline: none;
+}
+
+.reset {
+    width: 80px;
+    height: 45px;
+    left: 600px;
+    top: 696px;
+        background: linear-gradient(to right , #0197f5, #1e73be);
+    color: #ffffff;
+    font-size: 14px;
+    border-radius: 5px/5px;
+    font-family: Square;
+    cursor: pointer;
+    outline: none;
+}
+#login {
+    top: 500px;
+    text-align: center;
+    font-size: 50px;
+    color: #ffffff;
+        font-family: Square;
+}
+}
+
+

@@ -1,0 +1,270 @@
+
+legend {
+    font-size: 25px;
+}
+
+.Form {
+	 color:#2E4053;
+	 font-weight:bold;
+     opacity: 0.9;
+    position: relative;
+    text-align: center;
+}
+
+#name {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    margin-top: 10px;
+    font-size: 13px;
+    }
+
+#dob {
+    width: 80%;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+#password {
+    width: 80%;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+#contact {
+    width: 80%;
+    margin-top: 10px;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+#email {
+    width: 80%;
+    margin-top: 10px;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    color: #222;
+    font-size: 13px;
+    }
+
+.local {
+    width: 80%;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+.organisation {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    margin-top: 10px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+#designation {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    margin-top: 10px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+.residence {
+    width: 80%;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 11px;
+    }
+
+#language {
+       width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.tenth {
+    width: 80%;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 15px;
+}
+
+
+.twelth {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.twename {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    margin-top: 10px;
+    background: white;
+    padding: 5px;
+    font-size: 15px;
+}
+
+.tnpass {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    margin-top: 10px;
+    background: white;
+    padding: 5px;
+    font-size: 15px;
+}
+
+.twpass {
+    width: 80%;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 15px;
+}
+
+.tntname {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    margin-top: 10px;
+    background: white;
+    padding: 5px;
+    font-size: 15px;
+}
+
+.service {
+    width: 80%;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 11px;
+}
+
+.father {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    margin-top: 10px;
+    padding: 5px;
+    font-size: 13px;
+}
+
+.faoccupation {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.witnessaname {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.witnessaaddress {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.witnessbname {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    margin-top: 10px;
+    padding: 5px;
+    font-size: 13px;
+}
+
+.witnessbaddress {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.length {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px/5px;
+    background: white;
+    margin-top: 10px;
+    padding: 5px;
+    font-size: 13px;
+}
+
+
+.submit {
+    width: 80%;
+    height: 40px;
+    left: 600px;
+    top: 696px;
+    background: #1e73be;
+    color: #ffffff;
+    font-size: 15px;
+    margin-top: 10px;
+    border-radius: 5px/5px;
+    cursor: pointer;
+    outline: none;
+}
+

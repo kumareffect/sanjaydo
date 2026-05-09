@@ -1,0 +1,249 @@
+
+
+legend {
+    font-size: 25px;
+}
+
+body {
+    position: relative;
+text-align: center;
+}
+
+.Form {
+     top: 80px;
+	 color:#2E4053;
+	 font-weight:bold;
+     background-image: url("track.jpg");
+     opacity: 0.9;
+}
+
+#name {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+#dob {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+#password {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+#contact {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+#email {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+.local {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+.organisation {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+#designation {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+    }
+
+.residence {
+    width: 100px;
+    height: 30px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 11px;
+    }
+
+#language {
+       width: 100px;
+    height: 30px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 14px; 
+}
+
+.tenth {
+        width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 15px;
+}
+
+
+.twelth {
+        width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 15px;
+}
+
+.twename {
+        width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 15px;
+}
+
+.tnpass {
+        width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 15px;
+}
+
+.twpass {
+        width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 15px;
+}
+
+.tntname {
+        width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 15px;
+}
+
+.service {
+        width: 100px;
+    height: 30px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 11px;
+}
+
+.father {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+}
+
+.faoccupation {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+}
+
+.witnessaname {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+}
+
+.witnessaaddress {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+}
+
+.witnessbname {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+}
+
+.witnessbaddress {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+}
+
+.length {
+    width: 205px;
+    height: 28px;
+    border-radius: 5px/5px;
+    background: white;
+    padding: 5px;
+    font-size: 13px;
+}
+
+
+.submit {
+    width: 80px;
+    height: 40px;
+    left: 600px;
+    top: 696px;
+    background: #1e73be;
+    color: #ffffff;
+    font-size: 15px;
+    border-radius: 5px/5px;
+    cursor: pointer;
+    outline: none;
+}

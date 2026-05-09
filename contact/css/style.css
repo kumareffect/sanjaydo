@@ -1,0 +1,58 @@
+body {
+     font-family: sans-serif;
+}
+ h1 {
+     text-align: center;
+     color: forestgreen;
+     margin: 30px 0 50px;
+     position: relative;
+
+}
+.gallery {
+    text-align: center;
+    margin: 10px 50px;
+    position: relative;
+
+}
+.gallery img {
+    width: 230px;
+    padding: 5px;
+    filter: grayscale(100%);
+    transition: 1s;
+}
+.gallery img:hover {
+    filter: grayscale(0%);
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+#mobile {
+    font-size: 20px;
+    color: #464646;
+    font-family: Squares;
+}
+
+#whats_app {
+    font-size: 20px;
+    color: #464646;
+    font-family: Squares;
+}
+
+#gmail {
+    font-size: 20px;
+    color: #464646;
+     word-break: break-all;
+     font-family: Squares;
+}
+#name {
+    font-size: 20px;
+    color: violet;
+}
+#number {
+        font-size: 20px;
+    color: violet;
+}
+#email {
+        font-size: 20px;
+    color: violet;
+}

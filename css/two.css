@@ -1,0 +1,318 @@
+@media only screen and (max-width: 2000px) and (min-width: 1150px) {
+   
+    .containerd {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        display: table;
+        table-layout: fixed;
+        width: 100%;
+        height: 500px;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+
+    .itemd {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+
+    .itemdq {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+
+    .containers {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        display: table;
+        table-layout: fixed;
+        width: 100%;
+        height: 500px;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+
+    .items {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+
+    .itemsq {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+
+    .containerm {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        display: table;
+        table-layout: fixed;
+        width: 100%;
+        height: 500px;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+
+    .itemm {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+
+    .itemmq {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+}
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 1150px) and (min-width: 900px) {
+    .containerd {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        display: table;
+        table-layout: fixed;
+        width: 100%;
+        height: 380px;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+    .itemd {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+    .itemdq {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+
+    .containers {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        display: table;
+        table-layout: fixed;
+        width: 100%;
+        height: 380px;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+    .items {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+    .itemsq {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+
+    .containerm {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        display: table;
+        table-layout: fixed;
+        width: 100%;
+        height: 380px;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+    .itemm {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+    .itemmq {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+
+}
+
+
+@media only screen and (max-width: 900px) and (min-width: 768px) {
+    .containerd {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        display: table;
+        table-layout: fixed;
+        width: 100%;
+        height: 330px;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+    .itemd {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+    .itemdq {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+
+    .containers {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        display: table;
+        table-layout: fixed;
+        width: 100%;
+        height: 330px;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+    .items {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+    .itemsq {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+
+    .containerm {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        display: table;
+        table-layout: fixed;
+        width: 100%;
+        height: 330px;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+    .itemm {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+    .itemmq {
+        /* float:left; */
+        display: table-cell;
+        vertical-align: top;
+        
+    }
+
+}
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 768px) and (min-width: 0px) {
+    .containerd {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        width: 100%;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+    .itemd {
+        /* float:left; */
+        vertical-align: top;
+        
+    }
+    .itemdq {
+        /* float:left; */
+        vertical-align: top;
+        
+    }
+
+    .containers {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        width: 100%;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+    .items {
+        /* float:left; */
+        vertical-align: top;
+        
+    }
+    .itemsq {
+        /* float:left; */
+        vertical-align: top;
+        
+    }
+
+    .containerm {
+       
+        border-radius: 4px;
+        padding: 10px;
+        background: #fafafa;
+        width: 100%;
+        box-sizing: border-box;
+        border-spacing: 10px;
+    }
+    .itemm {
+        /* float:left; */
+        vertical-align: top;
+        
+    }
+    .itemmq {
+        /* float:left; */
+        vertical-align: top;
+        
+    }
+
+}
